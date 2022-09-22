@@ -1,4 +1,4 @@
-Welcome to the onboarding wiki!
+Welcome to the Fair! - Onboarding wiki for New Fellows
 
 Here are some helpful links and tips to get started.
 
